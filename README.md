@@ -1,4 +1,4 @@
-# Leonida Keys al 100%
+# Leonida al 100%
 
 Mapa personal de coleccionables de GTA 6 con rueda de radios. Hecho por fans, sin relación con Rockstar Games.
 
